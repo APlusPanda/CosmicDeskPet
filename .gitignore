@@ -1,0 +1,13 @@
+# 编译输出
+src/bin/
+src/obj/
+*.user
+.vs/
+
+# 编译好的发布文件（通过 GitHub Releases 发布）
+Release/
+
+# 本地文档（不公开）
+需求说明.md
+讨论过程.md
+进度说明.md
